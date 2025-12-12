@@ -1,0 +1,5 @@
+{
+  "name": "EmotiView",
+  "description": "A sophisticated, interactive sentiment analysis dashboard powered by Google Gemini 2.5 Flash. Features single-text deep analysis and batch processing with comparative visualizations.",
+  "requestFramePermissions": []
+}
